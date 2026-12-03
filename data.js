@@ -1,10 +1,3 @@
-/* ============================================================
-   THE ONLY FILE YOU EDIT.
-   - Change your details in SITE.
-   - To add a new project: copy one block inside PROJECTS,
-     paste it at the TOP of the list, and change the text.
-   - Put images in the "assets" folder and point to them below.
-   ============================================================ */
 
 window.SITE = {
   name: "Abanoub Barsoum",
@@ -16,19 +9,15 @@ window.SITE = {
   email: "abanoubbarsoum7@gmail.com",
   linkedin: "https://www.linkedin.com/in/abanoub-barsoum-655800202",
   phone: "+20 128 889 3296",
-  whatsapp: "201288893296",        // number only, with country code, for the WhatsApp button
-  github: "",                       // add your GitHub URL here when you have it
+  whatsapp: "201288893296",
+  github: "",
   cv: "abanoub barsoum.pdf",
 
-  // After you create a free account at goatcounter.com, put your site code here.
-  // Example: if your dashboard is abanoub.goatcounter.com, write "abanoub".
   goatcounter: "",
 
 
-  // Big line in the hero
   headline: "From dispatch to dashboard: operations data that teams act on.",
 
-  // Your photo: upload a picture named photo.jpg (or photo.png) next to index.html. Leave this empty and the site finds it.
   photo: "",
 
   about: [
@@ -120,15 +109,14 @@ window.PROJECTS = [
     title: "Why are food delivery orders late? An analysis of 5,422 orders",
     date: "April 2025 orders",
     note: "Real operations data, names removed",
-    summary: "I analysed one month of orders from a food delivery company I worked for, to find out whether orders really run late and where the time goes.",
+    summary: "I analysed one month of orders from a food delivery company I work for, to find out whether orders really run late and where the time goes.",
     kpis: [
       { value: "5,422", label: "orders analysed" },
       { value: "63%", label: "of order time spent waiting at the restaurant" },
       { value: "77%", label: "late by the promised ETA" },
       { value: "9.5 min", label: "average last-mile delivery" }
     ],
-    thumb: "late-by-eta.png",   // the small picture on the project card
-    // tools: ["Excel"],   // TODO: add the tools you used for this analysis, then remove the two slashes
+    thumb: "late-by-eta.png",
     problem: "Are orders running late, and if so, where exactly is the problem?",
     findings: [
       "The median order takes 45 minutes. 28 of them (63%) pass between the restaurant accepting the order and the driver picking it up. The delivery itself takes only about 9.5 minutes.",
@@ -176,9 +164,6 @@ window.PROJECTS = [
       { src: "operations.png", caption: "Operations: waste, cancellations, discounts and ratings", alt: "Operations and cost control page" },
       { src: "menu.png",       caption: "Menu: gross profit by item and margin by category", alt: "Menu and seasons page" },
       { src: "simulator.png",  caption: "Scenario simulator and branch KPI scorecard", alt: "Scenario simulator page" }
-    ],
-    links: [
-      { label: "View on GitHub", url: "" }   // paste the project repo link, or leave empty to hide the button
     ]
   }
 ];
